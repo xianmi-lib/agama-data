@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, publications, or software, please cite both the original author (Zhuang Chunjiang) and this archival snapshot under CC BY-NC-SA 4.0."
+type: dataset
+title: "agama-data: Zhuang Chunjiang's Agama & Pāli Parallel Corpus (Public Archive Snapshot)"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: "CC-BY-NC-SA-4.0"
+url: "https://www.xianmi.co/zh-tw/agama/"
+repository-code: "https://github.com/xianmi-lib/agama-data"
+authors:
+  - family-names: "Zhuang"
+    given-names: "Chunjiang"
+    alias: "莊春江"
+    website: "https://agama.buddhason.org/"
+  - name: "Xianmi Library"
+    alias: "顯密文庫"
+    website: "https://www.xianmi.co/"
+keywords:
+  - buddhism
+  - agama
+  - nikaya
+  - pali-canon
+  - sutta
+  - parallel-texts
+  - zhuang-chunjiang
+  - buddhist-studies
+  - digital-humanities
+  - json-schema
+  - open-data
+abstract: >-
+  Structured UTF-8 public archive snapshot of Upasaka Zhuang Chunjiang's
+  Chinese-Pāli Agama and Nikāya parallel corpus, archived verbatim from
+  agama.buddhason.org on 2026-12-30 under CC BY-NC-SA 4.0. Contains 7,348
+  suttas across 24 canons (four Chinese Agamas with North-South parallel
+  alignments, four Pāli Nikāyas, Udāna, Itivuttaka, thirteen Khuddaka works
+  including the 2025 Jātaka translations, and Milindapañha), 999 shared Agama
+  glossary notes, 4 Agama subject indexes (1,165 topics), 7 original books
+  (279 chapters plus 15 illustrations; original PDFs attached to the GitHub
+  Release), 4 Pali self-study lessons, and 8,955 static cross-canon links,
+  with Draft 2020-12 JSON Schemas and per-sutta raw SHA-256 provenance.

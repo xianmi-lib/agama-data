@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/xianmi-lib/agama-data/schemas/manifest.schema.json",
+  "title": "Agama Data Corpus Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "archived_at",
+    "license",
+    "source_site",
+    "online_edition",
+    "counts",
+    "redirects",
+    "mission",
+    "canons",
+    "books"
+  ],
+  "properties": {
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "archived_at": { "type": "string", "format": "date" },
+    "license": { "const": "CC-BY-NC-SA-4.0" },
+    "source_site": { "type": "string", "format": "uri" },
+    "online_edition": { "type": "string", "format": "uri" },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canons",
+        "suttas",
+        "books",
+        "book_chapters",
+        "book_images",
+        "glossary_notes",
+        "subject_indexes",
+        "subject_topics",
+        "pali_study_lessons",
+        "unique_sutta_cross_refs",
+        "static_cross_links"
+      ],
+      "properties": {
+        "canons": { "type": "integer", "minimum": 1 },
+        "suttas": { "type": "integer", "minimum": 1 },
+        "books": { "type": "integer", "minimum": 1 },
+        "book_chapters": { "type": "integer", "minimum": 1 },
+        "book_images": { "type": "integer", "minimum": 0 },
+        "glossary_notes": { "type": "integer", "minimum": 1 },
+        "subject_indexes": { "type": "integer", "minimum": 1 },
+        "subject_topics": { "type": "integer", "minimum": 1 },
+        "pali_study_lessons": { "type": "integer", "minimum": 1 },
+        "unique_sutta_cross_refs": { "type": "integer", "minimum": 0 },
+        "static_cross_links": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "redirects": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "mission": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "text"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "text": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "canons": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "group",
+          "title",
+          "description",
+          "sutta_count",
+          "dual_parallel_count",
+          "comp_note_count",
+          "has_topics",
+          "file"
+        ],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z]{2}$" },
+          "group": { "enum": ["agama", "nikaya", "khuddaka"] },
+          "title": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "sutta_count": { "type": "integer", "minimum": 1 },
+          "dual_parallel_count": { "type": "integer", "minimum": 0 },
+          "comp_note_count": { "type": "integer", "minimum": 0 },
+          "has_topics": { "type": "boolean" },
+          "file": { "type": "string", "pattern": "^data/suttas/[a-z]{2}\\.jsonl$" }
+        }
+      }
+    },
+    "books": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "description", "chapter_count", "file", "release_pdf"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+$" },
+          "title": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 },
+          "chapter_count": { "type": "integer", "minimum": 1 },
+          "file": { "type": "string", "pattern": "^data/books/[a-z0-9]+\\.json$" },
+          "release_pdf": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["filename", "bytes", "sha256"],
+            "properties": {
+              "filename": { "type": "string", "pattern": "^[a-z0-9]+\\.pdf$" },
+              "bytes": { "type": "integer", "minimum": 1 },
+              "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

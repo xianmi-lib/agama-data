@@ -1,0 +1,397 @@
+{
+  "version": "1.0.0",
+  "archived_at": "2026-12-30",
+  "license": "CC-BY-NC-SA-4.0",
+  "source_site": "https://agama.buddhason.org/",
+  "online_edition": "https://www.xianmi.co/zh-tw/agama/",
+  "counts": {
+    "canons": 24,
+    "suttas": 7348,
+    "books": 7,
+    "book_chapters": 279,
+    "book_images": 15,
+    "glossary_notes": 999,
+    "subject_indexes": 4,
+    "subject_topics": 1165,
+    "pali_study_lessons": 4,
+    "unique_sutta_cross_refs": 7066,
+    "static_cross_links": 8955
+  },
+  "redirects": {
+    "/sa/756/": "/sa/755/",
+    "/sa/757/": "/sa/755/",
+    "/sa/812/": "/sa/811/",
+    "/sa/903/": "/sa/902/",
+    "/sa/904/": "/sa/902/"
+  },
+  "mission": [
+    {
+      "label": "理念",
+      "text": "阿含經是佛教的根本經典，佛教各宗派發展的根源，佛弟子畢生中必讀的聖典。"
+    },
+    {
+      "label": "使命",
+      "text": "學習阿含經、推廣阿含經之學習（無關大小乘之爭）。"
+    },
+    {
+      "label": "服務",
+      "text": "隨分隨力地提供研讀阿含經的友善環境。"
+    },
+    {
+      "label": "主張",
+      "text": "從雜阿含第 1 經開始，以南北傳經文比對方式逐經研讀，從中發掘佛法核心教義，開發適合自己的實踐方法。"
+    }
+  ],
+  "canons": [
+    {
+      "id": "sa",
+      "group": "agama",
+      "title": "雜阿含經",
+      "description": "南北傳對讀・附正聞本與佛光本經號對照",
+      "sutta_count": 1357,
+      "dual_parallel_count": 944,
+      "comp_note_count": 1041,
+      "has_topics": true,
+      "file": "data/suttas/sa.jsonl"
+    },
+    {
+      "id": "ma",
+      "group": "agama",
+      "title": "中阿含經",
+      "description": "南北傳對讀・222 經完整經文與比對註解",
+      "sutta_count": 222,
+      "dual_parallel_count": 196,
+      "comp_note_count": 985,
+      "has_topics": true,
+      "file": "data/suttas/ma.jsonl"
+    },
+    {
+      "id": "da",
+      "group": "agama",
+      "title": "長阿含經",
+      "description": "南北傳對讀・30 部長經與巴利長部合參",
+      "sutta_count": 30,
+      "dual_parallel_count": 27,
+      "comp_note_count": 206,
+      "has_topics": true,
+      "file": "data/suttas/da.jsonl"
+    },
+    {
+      "id": "aa",
+      "group": "agama",
+      "title": "增壹阿含經",
+      "description": "南北傳對讀・序品暨 472 經完整對讀",
+      "sutta_count": 473,
+      "dual_parallel_count": 229,
+      "comp_note_count": 571,
+      "has_topics": true,
+      "file": "data/suttas/aa.jsonl"
+    },
+    {
+      "id": "sn",
+      "group": "nikaya",
+      "title": "相應部",
+      "description": "漢巴對讀・1,806 經五篇五十六相應全譯",
+      "sutta_count": 1806,
+      "dual_parallel_count": 0,
+      "comp_note_count": 720,
+      "has_topics": false,
+      "file": "data/suttas/sn.jsonl"
+    },
+    {
+      "id": "mn",
+      "group": "nikaya",
+      "title": "中部",
+      "description": "漢巴對讀・152 經根本・中・後五十經篇",
+      "sutta_count": 152,
+      "dual_parallel_count": 0,
+      "comp_note_count": 656,
+      "has_topics": false,
+      "file": "data/suttas/mn.jsonl"
+    },
+    {
+      "id": "dn",
+      "group": "nikaya",
+      "title": "長部",
+      "description": "漢巴對讀・34 部長篇經典與漢巴比對",
+      "sutta_count": 34,
+      "dual_parallel_count": 0,
+      "comp_note_count": 220,
+      "has_topics": false,
+      "file": "data/suttas/dn.jsonl"
+    },
+    {
+      "id": "an",
+      "group": "nikaya",
+      "title": "增支部",
+      "description": "漢巴對讀・1,764 經一集至十一集全譯",
+      "sutta_count": 1764,
+      "dual_parallel_count": 0,
+      "comp_note_count": 602,
+      "has_topics": false,
+      "file": "data/suttas/an.jsonl"
+    },
+    {
+      "id": "ud",
+      "group": "nikaya",
+      "title": "憂陀那",
+      "description": "漢巴對讀・80 經自說品感興偈頌",
+      "sutta_count": 80,
+      "dual_parallel_count": 0,
+      "comp_note_count": 78,
+      "has_topics": false,
+      "file": "data/suttas/ud.jsonl"
+    },
+    {
+      "id": "it",
+      "group": "nikaya",
+      "title": "如是語",
+      "description": "漢巴對讀・112 經一集至四集法語",
+      "sutta_count": 112,
+      "dual_parallel_count": 0,
+      "comp_note_count": 23,
+      "has_topics": false,
+      "file": "data/suttas/it.jsonl"
+    },
+    {
+      "id": "kh",
+      "group": "khuddaka",
+      "title": "小誦",
+      "description": "漢巴對讀・三歸依、慈經、吉祥經等九誦",
+      "sutta_count": 9,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/kh.jsonl"
+    },
+    {
+      "id": "dh",
+      "group": "khuddaka",
+      "title": "法句經",
+      "description": "漢巴對讀・二十六品四百二十三偈全譯",
+      "sutta_count": 26,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/dh.jsonl"
+    },
+    {
+      "id": "su",
+      "group": "khuddaka",
+      "title": "經集",
+      "description": "漢巴對讀・五品七十三經（含搶救補全 Su48 在崩解前經）",
+      "sutta_count": 73,
+      "dual_parallel_count": 0,
+      "comp_note_count": 19,
+      "has_topics": false,
+      "file": "data/suttas/su.jsonl"
+    },
+    {
+      "id": "vi",
+      "group": "khuddaka",
+      "title": "天宮事",
+      "description": "漢巴對讀・八十五篇善業果報偈頌",
+      "sutta_count": 85,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/vi.jsonl"
+    },
+    {
+      "id": "pv",
+      "group": "khuddaka",
+      "title": "餓鬼事",
+      "description": "漢巴對讀・五十一篇業報警惕故事",
+      "sutta_count": 51,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/pv.jsonl"
+    },
+    {
+      "id": "th",
+      "group": "khuddaka",
+      "title": "長老偈",
+      "description": "漢巴對讀・佛世大比丘弟子證悟偈頌",
+      "sutta_count": 112,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/th.jsonl"
+    },
+    {
+      "id": "ti",
+      "group": "khuddaka",
+      "title": "長老尼偈",
+      "description": "漢巴對讀・佛世比丘尼聖者證悟偈頌",
+      "sutta_count": 73,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/ti.jsonl"
+    },
+    {
+      "id": "ap",
+      "group": "khuddaka",
+      "title": "阿波陀那經",
+      "description": "漢巴對讀・603 篇佛與長老長老尼本行譬喻",
+      "sutta_count": 603,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/ap.jsonl"
+    },
+    {
+      "id": "bv",
+      "group": "khuddaka",
+      "title": "佛種姓",
+      "description": "漢巴對讀・過去二十四佛與釋尊本紀",
+      "sutta_count": 29,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/bv.jsonl"
+    },
+    {
+      "id": "cp",
+      "group": "khuddaka",
+      "title": "所行藏",
+      "description": "漢巴對讀・三十五篇波羅蜜菩薩行集",
+      "sutta_count": 35,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/cp.jsonl"
+    },
+    {
+      "id": "ps",
+      "group": "khuddaka",
+      "title": "無礙解道",
+      "description": "漢巴對讀・三十論系統闡釋智・見・止觀法義",
+      "sutta_count": 30,
+      "dual_parallel_count": 0,
+      "comp_note_count": 63,
+      "has_topics": false,
+      "file": "data/suttas/ps.jsonl"
+    },
+    {
+      "id": "ni",
+      "group": "khuddaka",
+      "title": "義釋",
+      "description": "漢巴對讀・大義釋與小義釋對《經集》逐句古註",
+      "sutta_count": 39,
+      "dual_parallel_count": 0,
+      "comp_note_count": 105,
+      "has_topics": false,
+      "file": "data/suttas/ni.jsonl"
+    },
+    {
+      "id": "ja",
+      "group": "khuddaka",
+      "title": "本生經典",
+      "description": "漢巴對讀・莊老師 2023–2025 辭世前所譯至二集 117 篇",
+      "sutta_count": 117,
+      "dual_parallel_count": 0,
+      "comp_note_count": 0,
+      "has_topics": false,
+      "file": "data/suttas/ja.jsonl"
+    },
+    {
+      "id": "mi",
+      "group": "khuddaka",
+      "title": "彌蘭王經",
+      "description": "漢巴對讀・那先比丘與彌蘭王法義問答 36 篇",
+      "sutta_count": 36,
+      "dual_parallel_count": 0,
+      "comp_note_count": 50,
+      "has_topics": false,
+      "file": "data/suttas/mi.jsonl"
+    }
+  ],
+  "books": [
+    {
+      "id": "bb",
+      "title": "學佛的基本認識",
+      "description": "從佛法特質、緣起無我到生活實踐與大乘菩薩行的完整入門導論",
+      "chapter_count": 41,
+      "file": "data/books/bb.json",
+      "release_pdf": {
+        "filename": "bb.pdf",
+        "bytes": 2111366,
+        "sha256": "dfe31c41e7b529f34da4c59c50160a4d18b377a6fe8712474868a5bbf14ddb5a"
+      }
+    },
+    {
+      "id": "buhis",
+      "title": "印度佛教思想史要略",
+      "description": "簡明勾勒印度宗教文明、原始佛教、部派分化迄大乘與秘密大乘之流變",
+      "chapter_count": 41,
+      "file": "data/books/buhis.json",
+      "release_pdf": {
+        "filename": "buhis.pdf",
+        "bytes": 1330353,
+        "sha256": "b82d5b982c29208d218259b7768cbafb3ea04d521d11b92a1e3e1277328bced1"
+      }
+    },
+    {
+      "id": "ann",
+      "title": "阿含經南北傳對讀摘記",
+      "description": "四部阿含與巴利四部逐經對讀筆記與核心法義摘錄",
+      "chapter_count": 17,
+      "file": "data/books/ann.json",
+      "release_pdf": {
+        "filename": "ann.pdf",
+        "bytes": 3325154,
+        "sha256": "e473057df2c2ee87e51e60e37bc8ace50a28e14cafc232d7846644a05fae9cbd"
+      }
+    },
+    {
+      "id": "as",
+      "title": "阿含經故事選",
+      "description": "精選 106 則佛、法、僧伽本懷公案與白話闡釋",
+      "chapter_count": 107,
+      "file": "data/books/as.json",
+      "release_pdf": {
+        "filename": "as.pdf",
+        "bytes": 1570126,
+        "sha256": "197855654c8c788f5dedd4ba8912184adb82b1eb763d1f8c1e4a78d45f8c6d1a"
+      }
+    },
+    {
+      "id": "nn20",
+      "title": "雜阿含經二十選",
+      "description": "莊春江居士 1991 年開山之作，精選二十部雜阿含核心經文詳釋",
+      "chapter_count": 31,
+      "file": "data/books/nn20.json",
+      "release_pdf": {
+        "filename": "nn20.pdf",
+        "bytes": 1206399,
+        "sha256": "9e5e2a3afa3a16cd2d1b994b3bad27ed749f48e759a9dcec482e9d24f73adb45"
+      }
+    },
+    {
+      "id": "mn12",
+      "title": "中阿含經十二選",
+      "description": "精選十二部中阿含要典，系統闡發四聖諦、因緣與止觀修道次第",
+      "chapter_count": 15,
+      "file": "data/books/mn12.json",
+      "release_pdf": {
+        "filename": "mn12.pdf",
+        "bytes": 756253,
+        "sha256": "e48704426cda802dfb7e3837fcdaf099b0a69db8147b1b700e70c5a05ba3c698"
+      }
+    },
+    {
+      "id": "tb",
+      "title": "阿含經隨身剪輯",
+      "description": "依不放逸、守護、心、無常、因緣等十七主題輯錄 164 則隨身法語",
+      "chapter_count": 27,
+      "file": "data/books/tb.json",
+      "release_pdf": {
+        "filename": "tb.pdf",
+        "bytes": 753939,
+        "sha256": "55d34209a68332f1b0eb4317cb52b6597d57d66d83187902e5344db3b5bd70bc"
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+ATTRIBUTION, LICENSE & ARCHIVAL NOTICE / 署名、許可與典藏附註
+=======================================================================
+
+License / 許可協議
+------------------
+This repository ("agama-data") is released under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0). See the verbatim legal code in LICENSE.
+
+本資料倉遵循知識共享「姓名標示-非商業性-相同方式分享 4.0 國際」（CC BY-NC-SA 4.0）
+授權條款釋出，完整法律條文見 LICENSE。
+
+Original Author & Source / 原作者與原始出處
+-------------------------------------------
+All Pāli-to-Chinese translations, Agama punctuation, North-South parallel
+annotations, Agama glossary notes, four-Agama subject indexes, Pali
+self-study guides, and original books in this archive are the lifelong
+scholarly work of Upasaka Zhuang Chunjiang (莊春江居士, d. August 2025),
+originally published at:
+
+  莊春江工作站 (Zhuang Chunjiang's Workshop)
+  https://agama.buddhason.org/
+
+The original site carries an irrevocable CC BY-NC-SA 4.0 grant on behalf
+of Zhuang Chunjiang's family. This public snapshot was archived directly
+from the live site on 2026-12-30 by Xianmi Library (顯密文庫) to ensure
+long-term scholarly preservation and open access.
+
+Online reading edition (non-commercial, permanently ad-free):
+  https://www.xianmi.co/zh-tw/agama/
+  https://www.xianmi.co/agama/
+
+Summary of Archival Adaptations / 典藏整理與改作說明
+----------------------------------------------------
+In accordance with CC BY-NC-SA 4.0 §3(a)(1)(B), the following structural
+normalizations were applied while preserving Zhuang Chunjiang's verbatim
+Traditional Chinese text:
+
+1. Encoding Normalization:
+   Legacy Big5-encoded book chapters (54 files) were decoded cleanly to
+   UTF-8 alongside the UTF-8 sutta corpus.
+2. Structured JSON / JSONL Extraction:
+   Legacy client-side JavaScript tables (`go2()`, `note()`, `local()`)
+   were expanded into self-contained UTF-8 JSON/JSONL records with
+   explicit Draft 2020-12 JSON Schemas. Every sutta record retains its
+   original relative path, URL, and the exact SHA-256 checksum of the
+   verbatim file archived on 2026-12-30 (`source.raw_sha256`).
+3. Static Cross-Link Resolution:
+   Dynamic PHP cross-reference queries (`sutra_show.php`) were resolved
+   to static canonical links (8,955 cross-links across suttas, notes,
+   and indexes).
+4. Orphaned Sutta Recovery:
+   `Su/Su48.htm` (《經集·在崩解前經》), unreachable in the original site
+   due to a missing dot typo (`go2("Su48htm")`) in `Su.js`, was rescued
+   and restored cleanly into `data/suttas/su.jsonl` (`su/48`).
+5. No Doctrinal Edits:
+   No Buddhist canonical texts, translations, or Zhuang Chunjiang's
+   commentaries were altered or rewritten.
+
+Intentional Third-Party Exclusions / 明確排除之第三方內容
+---------------------------------------------------------
+To keep this archive strictly within Zhuang Chunjiang's own CC BY-NC-SA 4.0
+works, all third-party materials hosted on the original site were excluded
+from this repository and its releases:
+
+- Tribute and memorial pages authored by third parties (`/ccc/`)
+- Audio/video lecture series by Venerable Yinshun and Lv Shengqiang (`/d.htm`, `/video/`)
+- Excerpts from translations of Ajahn Chah and Buddhadasa Bhikkhu (`book/aps/`)
+- 2015 Dharma talks by Venerable U Puññānanda (`/pa/`)
+- Online Pāli dictionary lookup interface derived from Mizuno Kōgen's
+  dictionary (`study/dic.php`)
+
+Note on Short Scholarly Citations / 按語中簡短學術引文說明
+----------------------------------------------------------
+Zhuang Chunjiang's comparative notes (`comp_notes`) and glossary notes
+occasionally quote brief English words or short phrases (maximum 167
+characters) from modern Pāli translators (e.g., Bhikkhu Bodhi, Maurice
+Walshe, Bhikkhu Ñāṇamoli) strictly for philological comparison.
